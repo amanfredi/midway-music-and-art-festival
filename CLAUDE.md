@@ -51,7 +51,7 @@ Offline-capable map/schedule PWA for the Midway Music & Arts Fest
   Hamline Park and correctly carries the park's address and plus code, and
   two more venues are ~14 m apart. **Valid data, not an error** (ruled
   2026-08-10) — don't flag it or propose validation against it. Overlapping
-  pins are a map-rendering concern, addressed by the MapLibre migration.
+  pins are a map-rendering concern, for the MapLibre map to handle.
 - `settings` is the last placeholder fixture; swapping it to the sheet is a
   one-line change in `content/config.json`.
 - Tests build from local fixtures only — keep them off the network. `npm test`
@@ -65,4 +65,4 @@ Offline-capable map/schedule PWA for the Midway Music & Arts Fest
   commit messages — **no ticket IDs** (personal repo; the Transfix convention
   doesn't apply). Use `[skip ci]` for commits that don't change the site.
 - Demo clock: append `?t=2026-10-03T15:00` to any URL so "On now" has content
-  before October.
+  outside the festival dates.
